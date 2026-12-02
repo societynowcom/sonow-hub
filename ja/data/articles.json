@@ -268,7 +268,7 @@
   {
     "article_id": "ja-hl26110503",
     "title": "日本郵便、サイバー攻撃で海外向け配送「UGX」の一部停止を発表",
-    "description": "日本郵便は2026年11月5日、出資先企業が提供する海外向け配送サービス「UGX」のシステムがサイバー攻撃を受け、一部利用ができない状態だと発表しました。復旧の見通しや情報漏えいの有無については調査を進めています。",
+    "description": "日本郵便は2026年11月5日、出資先企業が提供する海外向け配送サービス「UGX」のシステムがサイバー攻撃を受け、一部利用ができない状態だと発表しました。復旧の見通しや情報漏え��の有無については調査を進めています。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26110503/ja-hl26110503-japan-post-ugx-cyberattack.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26110503/ja-hl26110503.png",
     "image_alt": "日本郵便の海外向け配送サービスUGXのシステム障害を報じるイメージ",
@@ -556,7 +556,7 @@
   {
     "article_id": "ja-ta26102502",
     "title": "GMO、FX用VPS攻撃で全ユーザーに見舞金5000円と不正取引損失を補償へ　「攻撃者からの要求には応じず」",
-    "description": "GMOインターネットは2026年10月24日、FX自動売買用VPSへのサイバー攻撃を受け、全ユーザーに5000円の見舞金を支払い、不正取引の実損を補償すると発表。攻撃者からの要求は拒否し、政府に能動的サイバー防��の発動を要請した。",
+    "description": "GMOインターネットは2026年10月24日、FX自動売買用VPSへのサイバー攻撃を受け、全ユーザーに5000円の見舞金を支払い、不正取引の実損を補償すると発表。攻撃者からの要求は拒否し、政府に能動的サイバー防御の���動を要請した。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26102502/ja-ta26102502-gmo-fx-vps-cyberattack-compensation.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26102502/ja-ta26102502.png",
     "image_alt": "GMOインターネットが発表したFX用VPSへのサイバー攻撃に関する補償内容のイメージ",
@@ -1132,11 +1132,11 @@
     "description": "メガバンクやネット銀行がインドでIT開発を加速しています。三菱UFJは2026年度にもベンガルールでAI審査ツールを活用し、PayPay銀行は勘定系システムを自前開発します。14億人のIT人材を背景に銀行の経営環境が変わりつつあります。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26102204/ja-kn26102204-japan-banks-india-it-development.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26102204/ja-kn26102204.png",
-    "image_alt": "インド・ベンガルールのITオフィス街���働くエンジニアのイメージ",
+    "image_alt": "インド・ベンガルールのITオフィス街で働くエンジニアのイメージ",
     "keywords": [
       "三菱UFJフィナンシャル・グループ",
       "PayPay銀行",
-      "インドIT開発",
+      "イン��IT開発",
       "ベンガルール",
       "勘定系システム"
     ],
@@ -4402,7 +4402,7 @@
   {
     "article_id": "ja-ta26101202",
     "title": "楽天モバイル、KDDIローミングが大幅縮小――ユーザーへの説明責任は果たされているのか",
-    "description": "2026年10月1日、楽天モバイル向けKDDIローミングエリアが大幅縮小。神戸市で6割減、横浜市などでも5割超の減少が判明。KDDIは発表済みだが、楽天モバイルからのユーザーへの説明は不十分な状況が続いています。",
+    "description": "2026年10月1日、楽天モバイル向けKDDIローミングエリアが大幅縮小。神戸市で6割減、横浜市などでも5割超の減少が判明。KDDIは発表済みだが、楽天モバイル���らのユーザーへの説明は不十分な状況が続いています。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26101202/ja-ta26101202-rakuten-mobile-kddi-roaming-shrink.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26101202/ja-ta26101202.png",
     "image_alt": "楽天モバイルのロゴとKDDIのロゴ、ローミングエリア縮小を示す地図",
@@ -4731,7 +4731,7 @@
   },
   {
     "article_id": "ja-ta26101104",
-    "title": "日本人の大腸がん、約半数に腸内細菌の毒素が関与 40歳以下の発症では7割に変異痕跡 東大・阪大などが200人を全ゲノム解���",
+    "title": "日本人の大腸がん、約半数に腸内細菌の毒素が関与 40歳以下の発症では7割に変異痕跡 東大・阪大などが200人を全ゲノム解析",
     "description": "東京大学や大阪大学などの研究チームが日本人大腸がん患者200人の全ゲノムを解析。約半数で腸内細菌コリバクチンの毒素によるDNA損傷痕を確認、40歳以下では7割に達したとNature Geneticsで発表しました。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26101104/ja-ta26101104-colibactin-colorectal-cancer-japan.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26101104/ja-ta26101104.png",
@@ -5808,7 +5808,7 @@
     "description": "阪神が球団初の連覇を達成した2026年シーズン、救援陣の新星・工藤泰成、木下里都、神宮僚介が存在感を示しました。藤川球児監督の下で台頭した「JKK」の投球内容と球団戦略を分析します。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26100804/ja-kn26100804-hanshin-jkk-relief-pitchers-2026.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26100804/ja-kn26100804.png",
-    "image_alt": "阪神��イガースの救援陣がマウンドで集まる場面のイメージ",
+    "image_alt": "阪神���イガースの救援陣がマウンドで集まる場面のイメージ",
     "keywords": [
       "阪神タイガース",
       "工藤泰成",
@@ -7293,7 +7293,7 @@
   },
   {
     "article_id": "ja-hl26100403",
-    "title": "簗農相が熊本地震の被災地を視察　予算配分発言への言及を避ける",
+    "title": "簗農相が熊本地震の被災地を視察　��算配分発言への言及を避ける",
     "description": "簗農林水産大臣が2026年10月3日、熊本地震の被災地を視察しました。栃木県の道路予算配分をめぐる自身の発言について記者団から問われると、「個人としての政治活動に関わる発言は控える」と述べ、具体的な説明を避けました。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26100403/ja-hl26100403-yanagi-minister-kumamoto-earthquake.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26100403/ja-hl26100403.png",
@@ -7583,7 +7583,7 @@
     "description": "サッカー日本代表の久保建英選手と俳優の福原遥さんが2026年10月2日、それぞれのインスタグラムで結婚を発表しました。2人は交際を公表しておらず、突然の報告にファンから祝福の声が広がっています。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26100304/ja-hl26100304-kubo-fukuhara-marriage.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26100304/ja-hl26100304.png",
-    "image_alt": "サッカー日本代表の久保建英選手と俳���の福原遥さんが結婚を発表したことを伝えるニュース画像",
+    "image_alt": "サッカー日本代表の久保建英選手と俳優の福原遥さんが結婚を発表したことを伝えるニュース画像",
     "keywords": [
       "久保建英",
       "福原遥",
@@ -8179,7 +8179,7 @@
   {
     "article_id": "ja-kn26100104",
     "title": "ニデック内部統制の再構築、猶予1カ月　監査「不表明」が迫る人事刷新",
-    "description": "ニデックは2026年3月期有報でPwCジャパン監査法人から監査意見「不表明」を受けました。東証への内部統制報告期限が10月末に迫り、人事刷新を含む体���再構築が急務です。",
+    "description": "ニデックは2026年3月期有報でPwCジャパン監査法人から監査意見「不表明」を受けました。東証への内部統制報告期限が10月末に迫り、人事刷新を含む体制再構築が急���です。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26100104/ja-kn26100104-nidec-internal-control-rebuild-deadline.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26100104/ja-kn26100104.png",
     "image_alt": "ニデック本社ビルの外観と監査法人の不表明意見を報じるイメージ",
@@ -13895,7 +13895,7 @@
   },
   {
     "article_id": "ja-kn26090704",
-    "title": "欧州防衛ス��ートアップ、主要80社の25%が元軍人経営 実戦経験を製品開発に活用",
+    "title": "欧州防衛スタートアップ、主要80社の25%が元軍人経営 実戦経験を製品開発に活用",
     "description": "ロシアの脅威が高まる欧州で、防衛スタートアップ80社超のうち25%の経営幹部が元軍人であることが分かった。実戦経験を生かした製品改良が特徴で、無人地上車両などの開発を加速させている。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26090704/ja-kn26090704-europe-defense-startups-veteran-leaders.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26090704/ja-kn26090704.png",
@@ -14185,7 +14185,7 @@
     "description": "米国の女性解放運動を半世紀以上にわたり牽引したグロリア・スタイネム氏が9月2日、ニューヨークの自宅で死去した。92歳だった。自身が設立した財団が明らかにした。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26090405/ja-kn26090405-gloria-steinem-dies-at-92.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26090405/ja-kn26090405.png",
-    "image_alt": "グロリア・スタイネム��の肖像写真。晩年も活動を続けたフェミニストの姿",
+    "image_alt": "グロリア・スタイネム氏の肖像写真。晩年も活動を続けたフェミニストの姿",
     "keywords": [
       "グロリア・スタイネム",
       "フェミニズム",
@@ -14789,7 +14789,7 @@
   {
     "article_id": "ja-kn26073103",
     "title": "地方PRで地域経済を活性化 殿村美樹氏の手法と影響を分析",
-    "description": "TMオフィス社長・殿村美樹氏はゆるキャラやご当地グルメで地域ブランドを構築、観光客増と雇用創出に貢献。その手法と経済的影響を分析する。",
+    "description": "TMオフィス社長・殿村美樹氏はゆるキャラやご当地グルメで地域ブランドを構築、観光客増と雇��創出に貢献。その手法と経済的影響を分析する。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26073103/ja-kn26073103-local-pr-expert-tonomura-miki.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26073103/ja-kn26073103.png",
     "image_alt": "彦根城のゆるキャラ「ひこにゃん」と佐世保バーガーの写真、地域PRの成功事例",
@@ -26838,7 +26838,7 @@
   {
     "article_id": "ja-kn26061701",
     "title": "高市首相、G7サミット出席へフランス・エビアン入り 中東情勢や世界経済を協議",
-    "description": "高市首相は15日、フランス東部エビアンで開幕したG7サミットに出席。マクロン大統領主催の歓���行事に臨み、中東情勢や世界経済の安定策について首脳間で協議を開始した。",
+    "description": "高市首相は15日、フランス東部エビアンで開幕したG7サミットに出席。マクロン大統領主催の歓迎行事に臨み、中東情勢や世界経済の安定策について首脳間で協議を開始した。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26061701/ja-kn26061701-takaichi-g7-summit-evian-2026.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26061701/ja-kn26061701.png",
     "image_alt": "フランス東部エビアンのホテルで行われたG7サミットの歓迎行事に出席する高市首相と各国首脳",
@@ -27601,7 +27601,7 @@
   {
     "article_id": "ja-ta26061504",
     "title": "「パクリ疑惑」から2年半、ついに正式版へ「パルワールド」完成度に感心するも残念な点",
-    "description": "ポケットペアは「パルワールド」正式版1.0を7月10日にリリースすると発表。早期アクセス版から2年半、ポケモン類似性疑惑を乗り越え、完成度を高めたゲーム内容と、それでも残る課題について解説します。",
+    "description": "ポケットペアは「パルワールド」正式版1.0を7月10日にリリースすると発表。早期アクセス版から2年半、ポケモン類似性疑惑を乗り越え、完成度を高���たゲーム内容と、それでも残る課題について解説します。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26061504/ja-ta26061504-palworld-10-release-july-2026.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26061504/ja-ta26061504.png",
     "image_alt": "パルワールドのゲーム画面、パルと呼ばれるクリーチャーが草原で冒険する様子",
@@ -27906,7 +27906,7 @@
   {
     "article_id": "ja-ta26061401",
     "title": "DAZNが謝罪、「月額プラン」と誤認される記載で年間契約のサッカープランに混乱",
-    "description": "DAZN Japan Investmentは6月13日、年間契約の「DAZN Soccer」に月額プランと誤認される記載があったとして謝罪。5月30日～6月11日に対象期間。希望者は解約可能。",
+    "description": "DAZN Japan Investmentは6月13日、年間契約の「DAZN Soccer」に月額プランと誤認される記載が��ったとして謝罪。5月30日～6月11日に対象期間。希望者は解約可能。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26061401/ja-ta26061401-dazn-apologizes-soccer-plan-confusion.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26061401/ja-ta26061401.png",
     "image_alt": "DAZNのロゴとスマートフォン画面に表示されたサッカープランの申し込み画面",
@@ -28211,7 +28211,7 @@
       "Microsoft Teams",
       "データ消失",
       "東芝",
-      "システム障害",
+      "システム障���",
       "行政文書",
       "復元困難"
     ],
@@ -28525,7 +28525,7 @@
   {
     "article_id": "ja-ta26061204",
     "title": "NECとAnthropic、三井住友FGや明治安田など金融8社とAI共創へ——新たな価値創出に向けた取り組みを開始",
-    "description": "NECは6月11日、Anthropicおよび三井住友FGや明治安田生命など金融8社と、AI活用による新たな価値創出に向けた共創の取り組みを開始すると発表しました。",
+    "description": "NECは6月11日、Anthropicおよび三井住友FGや明治安田生命など金融8社と、AI活用���よる新たな価値創出に向けた共創の取り組みを開始すると発表しました。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26061204/ja-ta26061204-nec-anthropic-financial-ai-collaboration.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26061204/ja-ta26061204.png",
     "image_alt": "NECとAnthropicのロゴ、および三井住友FGや明治安田生命など金融8社のロゴが並んだ画像",
@@ -31285,7 +31285,7 @@
   {
     "article_id": "ja-ta26060203",
     "title": "米Microsoft、NVIDIAの新チップ「RTX Spark」搭載「Surface Laptop Ultra」を発表——大規模AIモデルをローカル実行",
-    "description": "米Microsoftは2026年5月31日、NVIDIAの新型Armプロセッサ「RTX Spark」を搭載した高性能ノートPC「Surface Laptop Ultra」を発表。1PFLOPSのAI性能で大規模モ���ルをローカル実行可能。",
+    "description": "米Microsoftは2026年5月31日、NVIDIAの新型Armプロセッサ「RTX Spark」を搭載した高性能ノートPC「Surface Laptop Ultra」を発表。1PFLOPSのAI性能で大規模モ��ルをローカル実行可能。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26060203/ja-ta26060203-surface-laptop-ultra-rtx-spark.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26060203/ja-ta26060203.png",
     "image_alt": "Microsoft Surface Laptop Ultraの外観イメージ。15インチmini-LEDディスプレイとNVIDIA RTX Spark搭載の高性能ノートPC。",
@@ -31577,7 +31577,7 @@
   {
     "article_id": "ja-kn26060203",
     "title": "埼玉・川口の住宅で介護支援専門員と住人の男性死亡、刃物使用か",
-    "description": "埼玉県川口市の住宅で1日、介護支援専門員の女性が刃物で刺され、住人の男性も首を切り死亡。訪問診療中に発生し、警察が殺人事件として捜査。",
+    "description": "埼玉県川口市の住宅で1日、介護支援専門員の女性が刃物で刺され、住人の男性も首を切り死亡。訪問診療中に発生し、��察が殺人事件として捜査。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26060203/ja-kn26060203-saitama-care-manager-stabbing-deaths.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26060203/ja-kn26060203.png",
     "image_alt": "埼玉県川口市の住宅で発生した死亡事件の現場に張られた規制線",
@@ -32473,12 +32473,12 @@
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26060105/ja-hl26060105.png",
     "image_alt": "ザポリージャ原子力発電所の外観。6基の原子炉と冷却塔が写る。周囲は警戒区域となっている。",
     "keywords": [
-      "ザポリージャ原発",
+      "ザポリージャ原���",
       "ウクライナ",
       "ロシア",
       "無人機攻撃",
       "IAEA",
-      "原子��安全",
+      "原子力安全",
       "ウクライナ情勢",
       "国際社会"
     ],
@@ -32774,7 +32774,7 @@
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26053002/ja-hl26053002.png",
     "image_alt": "ホワイトハウスのシチュエーション・ルームで会議を行うトランプ大統領と高官たち",
     "keywords": [
-      "トランプ大統領",
+      "トランプ大���領",
       "イラン協議",
       "ホワイトハウス",
       "シチュエーション・ルーム",
@@ -33073,7 +33073,7 @@
     "keywords": [
       "カンボジア",
       "名誉領事",
-      "申��漏れ",
+      "申告漏れ",
       "仙台国税局",
       "税務調査"
     ],
@@ -35466,7 +35466,7 @@
     ],
     "category": "kn",
     "date": "2026-05-27",
-    "source": "日経新聞",
+    "source": "��経新聞",
     "source_url": "https://www.nikkei.com/article/DGXZQOGR22CMR0S6A520C2000000/",
     "quality_score": 70,
     "translate_of": null,
@@ -35761,7 +35761,7 @@
   {
     "article_id": "ja-kn26052001",
     "title": "定年後にワイナリー起業、十勝ぶどう園・中村利雄氏の挑戦",
-    "description": "帯広信用金庫の元常務理事・中村利���氏が70歳で十勝ぶどう園を設立。2025年にワイナリー完成、自社醸造ワインを初出荷。十勝発のオーガニックワイン普及を目指す挑戦の軌跡。",
+    "description": "帯広信用金庫の元常務���事・中村利雄氏が70歳で十勝ぶどう園を設立。2025年にワイナリー完成、自社醸造ワインを初出荷。十勝発のオーガニックワイン普及を目指す挑戦の軌跡。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26052001/ja-kn26052001-tokachi-winery-retirement-entrepreneurship.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26052001/ja-kn26052001.png",
     "image_alt": "十勝ぶどう園でブドウを手にする中村利雄氏の写真",
@@ -36971,7 +36971,7 @@
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26052301/ja-hl26052301.png",
     "image_alt": "沖縄県名護市辺野古沖の海上で転覆した船の周辺を捜索する海上保安庁の巡視艇",
     "keywords": [
-      "辺野古沖転覆事故",
+      "辺野��沖転覆事故",
       "文部科学省",
       "政治的中立性",
       "高校教育",
@@ -37931,7 +37931,7 @@
   },
   {
     "article_id": "ja-hl26051401",
-    "title": "青森県で震度3の地震 弘前市と西目屋村で観測 津波の心配なし",
+    "title": "青森県で震度3の地震 弘前市と西��屋村で観測 津波の心配なし",
     "description": "14日午前2時32分ごろ、青森県で震度3の地震を観測。震源は青森県東方沖、津波の心配なし。弘前市と西目屋村で震度3を記録。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26051401/ja-hl26051401-aomori-earthquake-may-14-2026.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26051401/ja-hl26051401.png",
@@ -38674,7 +38674,7 @@
   {
     "article_id": "ja-ta26051105",
     "title": "「チラシを配っても、家なんて売れないでしょ」それでもオープンハウスが路上営業を続ける理由とは",
-    "description": "オープンハウスが路上営業を続ける理由を探る。チラシ配りは成約の3割を生み、ネット未掲載物件との出会いも。DX化が進む中でもアナログ手法が生き残る��理性とは。",
+    "description": "オープンハウスが路上営業を続ける理由を探る。チラシ配りは成約の3割を生み、ネット未掲載物件との出会いも。DX化が進む中でもアナログ手法が生き残る合理性とは。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26051105/ja-ta26051105-open-house-street-sales-reason.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26051105/ja-ta26051105.png",
     "image_alt": "オープンハウスの営業担当者が路上でチラシを配布している様子",
@@ -38979,7 +38979,7 @@
     "image_alt": "森保一監督が記者会見で三笘薫選手の負傷について説明する様子",
     "keywords": [
       "三笘薫",
-      "サッ��ーワールドカップ2026",
+      "サッカーワールドカップ2026",
       "サッカー日本代表",
       "森保一",
       "負傷"
@@ -39133,7 +39133,7 @@
   {
     "article_id": "ja-kn26051005",
     "title": "世界卓球、日本女子が6大会連続で決勝進出 早田ひなが逆転勝利で貢献",
-    "description": "世界卓球団体戦で日本女子がドイツを3-0で破り、6大会連続の決勝進出。早田ひな選手が逆転勝利で貢献。10日の決勝は中国と対戦。",
+    "description": "世界卓球団体戦で日本女子がドイツを3-0で破り、6大会連続の決勝進出。早田���な選手が逆転勝利で貢献。10日の決勝は中国と対戦。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26051005/ja-kn26051005-world-table-tennis-japan-women.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26051005/ja-kn26051005.png",
     "image_alt": "世界卓球団体戦でプレーする早田ひな選手の写真",
@@ -39292,7 +39292,7 @@
   {
     "article_id": "ja-hl26051001",
     "title": "小説家の鈴木光司さん死去 68歳 「リング」「らせん」などで知られる",
-    "description": "ホラー小説「リング」シリーズで知られる鈴木光司さんが8日に死去。68歳。1990年にデビ���ーし、国内外で映画化された作品で幅広い層に影響を与えた。",
+    "description": "ホラー小説「リング」シリーズで知られる鈴木光司さんが8日に死去。68歳。1990年にデビューし、国内外で映画化された作品で幅広い層に影響を与えた。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26051001/ja-hl26051001-suzuki-koji-author-ring-dies.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26051001/ja-hl26051001.png",
     "image_alt": "小説家の鈴木光司さんが執筆中の写真。柔和な表情を見せている。",
@@ -40360,7 +40360,7 @@
   {
     "article_id": "ja-kn26043003",
     "title": "日経平均6万円時代の企業統治改革 現預金活用と株主との信頼構築が焦点に",
-    "description": "日経平均が6万円台初到達を受け、企業統治改革が新段階へ。金融庁と東証が5年ぶりにガバナンス・コード改訂案を公表。現預金の適正管理と成長投資への転換が日本経済の持続的成長の鍵となる。",
+    "description": "日経平均が6万円台初到達を受け、企業統治改革が新段階へ。金融庁と���証が5年ぶりにガバナンス・コード改訂案を公表。現預金の適正管理と成長投資への転換が日本経済の持続的成長の鍵となる。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26043003/ja-kn26043003-nikkei-60000-corporate-governance-reform.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26043003/ja-kn26043003.png",
     "image_alt": "東京証券取引所のディーリングルームと企業ガバナンスに関する会議の様子",
@@ -40802,7 +40802,7 @@
   {
     "article_id": "ja-hl26042905",
     "title": "ホンダ、2040年EV100%目標を正式撤回 新戦略は「脱炭素への多様なアプローチ」へ転換",
-    "description": "ホンダは2040年までに新車��売をすべてEVと燃料電池車とする目標を撤回。EV事業の不振による巨額損失を受け、脱炭素化へ多様な技術を並行して開発する新戦略に転換します。",
+    "description": "ホンダは2040年までに新車販売をすべてEVと燃料電池車とする目標を撤回。EV事業の不振による巨額損失を受け、脱炭素化へ多様な技術を並行して開発する新戦略に転換します。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26042905/ja-hl26042905-honda-ev-strategy-shift-2026.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26042905/ja-hl26042905.png",
     "image_alt": "ホンダ本社ビルと電気自動車のイメージ画像",
@@ -41401,7 +41401,7 @@
     "description": "電気事業連合会の森望会長がホルムズ海峡封鎖によるエネルギー供給不安を受け、脱炭素政策の一時停止を提言。LNG価格高騰や電力安定供給への影響を分析し、エネルギー安全保障の観点から政策見直しの必要性を訴える。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26042405/ja-kn26042405-energy-security-carbon-neutral-review.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26042405/ja-kn26042405.png",
-    "image_alt": "電気事業連合会の森望会長��液化天然ガス（LNG）タンカーのイメージ図",
+    "image_alt": "電気事業連合会の森望会長と液化天然ガス（LNG）タンカーのイメージ図",
     "keywords": [
       "脱炭素",
       "ホルムズ海峡",
@@ -41707,7 +41707,7 @@
   {
     "article_id": "ja-kn26042302",
     "title": "高市首相と維新の連立政権、政策協力と経済運営の行方",
-    "description": "2026年の高市早苗首相率いる自民党と日本維新の���の連立政権における政策協力の実態と経済政策への影響を、政治アナリストの見解を交えて詳しく解説します。",
+    "description": "2026年の高市早苗首相率いる自民党と日本維新の会の連立政権における政策協力の実態と経済政策への影響を、政治アナリストの見解を交えて詳しく解説します。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26042302/ja-kn26042302-japan-coalition-government-economic-impact.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26042302/ja-kn26042302.png",
     "image_alt": "高市早苗首相と日本維新の会幹部による政策協議の様子",
@@ -41825,7 +41825,7 @@
     "keywords": [
       "山林火災",
       "岩手県",
-      "大槌町",
+      "大���町",
       "消火活動",
       "延焼"
     ],
@@ -42305,7 +42305,7 @@
   {
     "article_id": "ja-ta26042102",
     "title": "ヤマト運輸と佐川急便、三陸沖地震の津波警報で配送遅延を発表 北海道・岩手・宮城で一部集荷停止",
-    "description": "2026年4月20日に三陸���で発生した震度5強の地震と津波警報により、ヤマト運輸と佐川急便が配送遅延を発表。安全確保のため北海道・岩手・宮城の一部地域で集荷停止を実施。",
+    "description": "2026年4月20日に三陸沖で発生した震度5強の地震と津波警報により、ヤマト運輸と佐川急便が配送遅延を発表。安全確保のため北海道・岩手・宮城の一部地域で集荷停止を実施。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26042102/ja-ta26042102-delivery-delay-tsunami-warning-2026.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26042102/ja-ta26042102.png",
     "image_alt": "ヤマト運輸と佐川急便のウェブサイトに掲載された配送遅延のお知らせ画面",
@@ -42723,7 +42723,7 @@
   {
     "article_id": "ja-kn26042005",
     "title": "エルピーダメモリ経営破綻の真相と国家のプランB、知られざる攻防戦の全容",
-    "description": "2012年に経営破綻したエルピーダメモリの真相を探る。国家が準備したプランBと関係者の知られざる攻防戦を詳細に分析し、日本半導体産業の教訓を考察します。",
+    "description": "2012年に経営破綻したエルピーダメモリの真相を探る。国家が準備したプランBと関係者の知られざる攻防戦を詳細に分析し、日本半導体産業の教���を考察します。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26042005/ja-kn26042005-elpida-memory-bankruptcy-government-plan.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26042005/ja-kn26042005.png",
     "image_alt": "エルピーダメモリの半導体製造工場と関係者の会議風景",
@@ -43209,7 +43209,7 @@
   {
     "article_id": "ja-hl26041905",
     "title": "京都男児遺体遺棄事件で誤情報拡散 警察が外国人容疑者説を否定",
-    "description": "京都府南丹市の男児遺体遺棄事件で、容疑者が外国籍とする虚偽情報がSNSで拡���。警察は事実無根と否定し、正確な情報発信を呼びかけています。事件をめぐる誤情報の拡散防止が課題に。",
+    "description": "京都府南丹市の男児遺体遺棄事件で、容疑者が外国籍とする虚偽情報がSNSで拡散。警察は事実無根と否定し、正確な情報発信を呼びかけています。事件をめぐる誤情報の拡散防止が課題に。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26041905/ja-hl26041905-kyoto-fake-news-spread-police.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26041905/ja-hl26041905.png",
     "image_alt": "スマートフォンに表示されるSNS画面と警察署をイメージしたイラスト",
@@ -43323,7 +43323,7 @@
     "description": "ソフトバンクは2026年4月24日、AIネイティブスマートフォン「Natural AI Phone」を発売。OSレベルで統合されたAIがアプリ横断操作を可能にし、ユーザーの好みに応じた提案を自動化します。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26041803/ja-ta26041803-softbank-ai-phone-release.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26041803/ja-ta26041803.png",
-    "image_alt": "ソフトバンクのNatural AI Phone、True BlackとTrue Whiteの2色展開のAIスマートフォン",
+    "image_alt": "ソフトバンクのNatural AI Phone、True BlackとTrue Whiteの2色展開のAIスマートフ��ン",
     "keywords": [
       "ソフトバンク",
       "Natural AI Phone",
@@ -43628,7 +43628,7 @@
   },
   {
     "article_id": "ja-ta26041301",
-    "title": "iモードとFOMAが27年の歴史に幕 〜日本のモバイルインターネット革命は何を残したのか",
+    "title": "iモードとFOMAが27年の歴��に幕 〜日本のモバイルインターネット革命は何を残したのか",
     "description": "NTTドコモが2026年3月31日にiモードとFOMAサービスを終了。1999年に始まった日本のモバイルインターネット革命は、技術進化と業界構造変化の中でその役割を終えました。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26041301/ja-ta26041301-imode-foma-service-ends-2026.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26041301/ja-ta26041301.png",
@@ -44888,7 +44888,7 @@
   {
     "article_id": "ja-ta26040904",
     "title": "NASAアルテミスIIミッション、月面から撮影した「アースセット」の驚異的な画像を公開",
-    "description": "NASAのアルテミスIIミッションが月面から地球が沈む「アースセット」を撮影。有人月周回ミッションで得られた貴重な画像データを公���し、科学コミュニティで分析が進んでいる。",
+    "description": "NASAのアルテミスIIミッションが月面から地球が沈む「アースセット」を撮影。有人月周回ミッションで得られた貴重な画像データを公開し、科学コミュニティで分析が進んでいる。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26040904/ja-ta26040904-nasa-artemis-ii-earthset-moon.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26040904/ja-ta26040904.png",
     "image_alt": "月面から見た地球が沈んでいくアースセットの様子を捉えたアルテミスIIの画像",
@@ -45703,7 +45703,7 @@
   {
     "article_id": "ja-kn26040702",
     "title": "米サービス業景況感が予想下回る、3月は54.0に低下 物価指数は13年ぶり高水準",
-    "description": "2026年3月の米ISM非製造業景況感指数は54.0と前月比2.1ポイント低下。市場予想55.4を下回り、物価指数は13年ぶり高水準に。中東情勢を背景としたエネルギー価格高騰が影響しています。",
+    "description": "2026年3月の米ISM非製造業景況感指数は54.0と前月比2.1ポイント低下。市場予想55.4を下回り、物価指数は13年ぶり高水準に。中東情勢を背景としたエネルギー��格高騰が影響しています。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26040702/ja-kn26040702-us-service-sector-slows-march.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26040702/ja-kn26040702.png",
     "image_alt": "ニューヨークのワイン専門店で買い物をする客の様子（2026年3月撮影）",
@@ -45791,7 +45791,7 @@
   {
     "article_id": "ja-hl26040702",
     "title": "ニューヨーク原油市場でWTI先物価格が一時114ドル台に上昇 中東情勢緊迫化で供給懸念強まる",
-    "description": "2026��4月6日、ニューヨーク原油市場でWTI先物価格が一時1バレル＝114ドル台まで上昇。中東情勢の緊迫化に伴う供給懸念が背景にあり、日本のエネルギー調達コースへの影響が懸念されます。",
+    "description": "2026年4月6日、ニューヨーク原油市場でWTI先物価格が一時1バレル＝114ドル台まで上昇。中東情勢の緊迫化に伴う供給懸念が背景にあり、日本のエネルギー調達コースへの影響が懸念されます。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26040702/ja-hl26040702-crude-oil-price-surge-114.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26040702/ja-hl26040702.png",
     "image_alt": "ニューヨーク原油市場の価格表示画面と中東地域の地図",
@@ -46300,7 +46300,7 @@
     "description": "イオングループが2026年4月実施中の決済キャンペーンをまとめました。WAON POINT最大10倍還元、電気料金支払いで1500ポイント付与など、消費者にとって有利な条件が揃っています。期間は5月31日まで。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26040505/ja-ta26040505-aeon-april-2026-campaign-points.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26040505/ja-ta26040505.png",
-    "image_alt": "イオングループの決済サービスとポイント還元キャンペーンのイメージ図",
+    "image_alt": "イオングループの決済サービ��とポイント還元キャンペーンのイメージ図",
     "keywords": [
       "イオン",
       "WAON POINT",
@@ -47059,7 +47059,7 @@
   {
     "article_id": "ja-kn26050903",
     "title": "カフェイン量を選べるコーヒー店が人気、愛飲家の間で「午後はハーフ」睡眠ケア意識が高まる",
-    "description": "2025年の��カフェコーヒー輸入量が過去最高を更新。東京・日本橋のカフェ「CHOOZE COFFEE」では全メニューでカフェイン量を選択可能に。1日3杯以上の愛飲家の間で「午後はハーフデカフェ」が定着し、睡眠ケア意識が消費を牽引している。",
+    "description": "2025年のデカフェコーヒー輸入量が過去最高を更新。東京・日本橋のカフェ「CHOOZE COFFEE」では全メニューでカフェイン量を選択可能に。1日3杯以上の愛飲家の間で「午後はハーフデカフェ」が定着し、睡眠ケア意識が消費を牽引している。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26050903/ja-kn26050903-caffeine-control-coffee-trend-japan.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26050903/ja-kn26050903.png",
     "image_alt": "東京・日本橋のカフェ「CHOOZE COFFEE」でカフェイン量を選ぶメニューボード",
@@ -47350,7 +47350,7 @@
   },
   {
     "article_id": "ja-ta26040402",
-    "title": "BS朝日がBS4K放送終了を発表 2026年に民放キー局5社���てが4K撤退へ",
+    "title": "BS朝日がBS4K放送終了を発表 2026年に民放キー局5社全てが4K撤退へ",
     "description": "BS朝日がBS4K放送の終了を発表。民放キー局5社全てが4K放送から撤退する方針を示した。オンライン配信の台頭や事業環境の悪化が背景に。2027年までに段階的に終了する見込み。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26040402/ja-ta26040402-bs-asahi-4k-broadcast-ending.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26040402/ja-ta26040402.png",
@@ -48104,7 +48104,7 @@
     "description": "ニューヨーク債券市場で10年物国債利回りは4.32%と横ばい。原油価格上昇の一服によりインフレ懸念が後退したが、米イラン情勢の不透明感が重しに。日本経済への影響を専門家が解説。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26040201/ja-kn26040201-us-bond-yield-crude-oil.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26040201/ja-kn26040201.png",
-    "image_alt": "ニューヨーク債券市場のチャートと原油価格変動を表示するディスプレイ",
+    "image_alt": "ニューヨーク債券市場のチャートと原油価格変動を表示するディスプ��イ",
     "keywords": [
       "米国債",
       "利回り",
@@ -48255,7 +48255,7 @@
   {
     "article_id": "ja-hl26040203",
     "title": "京王線で踏切事故 列車と車が接触 運転見合わせで通勤ラッシュに影響",
-    "description": "京王線で列車と車の接触事故が発生。飛田給～府中間などで運転を見合わせ。復旧作業が続き、通勤時間帯に影響が出ています。詳細な状況��代替交通手段を解説します。",
+    "description": "京王線で列車と車の接触事故が発生。飛田給～府中間などで運転を見合わせ。復旧作業が続き、通勤時間帯に影響が出ています。詳細な状況と代替交通手段を解説します。",
     "url": "https://justnow.kr/ja/article/hl/ja-hl26040203/ja-hl26040203-keio-line-accident-suspension.html",
     "image_url": "https://justnow.kr/ja/article/hl/ja-hl26040203/ja-hl26040203.png",
     "image_alt": "京王線の運転見合わせ状況を伝える駅構内の表示画面",
@@ -48563,7 +48563,7 @@
   {
     "article_id": "ja-kn26040103",
     "title": "米国求人件数2月は688万件、5%減 教育・飲食で顕著な減少",
-    "description": "米国2月の求人件���は前月比5%減の688万件。教育・飲食業で大幅減、賃金上昇圧力緩和でFRBの利下げ観測強まる。日本企業の輸出や現地採用に影響必至。",
+    "description": "米国2月の求人件数は前月比5%減の688万件。教育・飲食業で大幅減、賃金上昇圧力緩和でFRBの利下げ観測強まる。日本企業の輸出や現地採用に影響必至。",
     "url": "https://justnow.kr/ja/article/kn/ja-kn26040103/ja-kn26040103-us-job-openings-february-decline.html",
     "image_url": "https://justnow.kr/ja/article/kn/ja-kn26040103/ja-kn26040103.png",
     "image_alt": "米国労働市場の求人件数推移を示すグラフと分析資料",
@@ -49311,7 +49311,7 @@
   {
     "article_id": "ja-ta26033002",
     "title": "MNPワンストップサービスで想定外の遅延と手続き漏れ 乗り換えユーザーが陥りやすい落とし穴を検証",
-    "description": "2026年現在、MNPワンストップサービスを利用した携帯乗り換えで、日本通信では予約番号発行に最大2日かかる場合があり、NTTドコモ系は回線自動切り替えがないため手動設定が必要です。サービス利用時の注意点を解説します。",
+    "description": "2026年現在、MNPワンストップ��ービスを利用した携帯乗り換えで、日本通信では予約番号発行に最大2日かかる場合があり、NTTドコモ系は回線自動切り替えがないため手動設定が必要です。サービス利用時の注意点を解説します。",
     "url": "https://justnow.kr/ja/article/ta/ja-ta26033002/ja-ta26033002-mnp-one-stop-pitfalls-2026.html",
     "image_url": "https://justnow.kr/ja/article/ta/ja-ta26033002/ja-ta26033002.png",
     "image_alt": "スマートフォンの画面に表示されたMNP予約番号入力画面と、複数のSIMカードが写っているイメージ画像",
@@ -49996,7 +49996,7 @@
   {
     "article_id": "ai260324001511-ja",
     "title": "韓国開発のAIコーディングツール「グース」、高額な競合に開発者から支持",
-    "description": "韓国のブロックが開発したオープンソースAIエージェント「グース」が、有料のAIコーディングツール「クロードコード」の利用制限に反発する開発者から注目を集めていま��。グースはローカル環境で動作し、データプライバシーとオフライン作業を保証します。",
+    "description": "韓国のブロックが開発したオープンソースAIエージェント「グース」が、有料のAIコーディングツール「クロードコード」の利用制限に反発する開発者から注目を集めています。グースはローカル環境で動作し、データプライバシーとオフライン作業を保証します。",
     "url": "https://justnow.kr/ja/article/ai/ai260324001511-ja/ai260324001511-ja-200-ai.html",
     "image_url": "https://justnow.kr/ja/article/ai/ai260324001511-ja/ai260324001511-ja.png",
     "image_alt": "앤트로픽 클로드 코드, 월 200달러 요금제에 개발자 반발… 블록의 오픈소스 AI 구스 무료 대안 부상",
@@ -50472,7 +50472,7 @@
     "description": "韓国のクラウドプラットフォーム「レイルウェイ」がシリーズBで1億ドルの資金調達に成功しました。AIアプリケーション需要の高まりを受け、既存のクラウドインフラの限界を克服する独自の技術で注目を集めています。開発者の間での口コミが広がり、フォーチュン500企業の31%が顧客となっています。",
     "url": "https://justnow.kr/ja/article/ai/ai260323001510-ja/ai260323001510-ja-ai-aws-1.html",
     "image_url": "https://justnow.kr/ja/article/ai/ai260323001510-ja/ai260323001510-ja.png",
-    "image_alt": "레일웨이, AI 네이티브 클라���드 인프라로 AWS 도전에 1억 달러 투자 유치",
+    "image_alt": "레일웨이, AI 네이티브 클라우드 인프라로 AWS 도전에 1억 달러 투자 유치",
     "keywords": [
       "クラウド",
       "AI",
@@ -53355,7 +53355,7 @@
   {
     "article_id": "kn260308001-ja",
     "title": "米金利据え置き、韓国の物価上昇は？経済の裏側を分析",
-    "description": "アメリカ連邦準備制度理事会（FRB）が金利を据え置いたものの、韓国国内では依然として卵などの生活必需品価格が高騰しています。本記事では、アメリカの金融政策が韓国の物価に与える影響と、その経済的メカニズムを分析し、韓国経済が直面する課題を考察します。",
+    "description": "アメリカ連邦準備制度理事会（FRB）が金利を据え置いたものの、韓国国内では依然として卵などの生活必需品価格が高騰しています。本記事では、アメリカの金融政策が韓国の物価に与える影響と、その経済的メカニズムを分析し���韓国経済が直面する課題を考察します。",
     "url": "https://justnow.kr/ja/article/kn/kn260308001-ja/kn260308001-ja-kn260308001.html",
     "image_url": "https://justnow.kr/ja/article/kn/kn260308001-ja/kn260308001-ja.png",
     "image_alt": "한국 기준금리 동결 관련 이미지",
@@ -53861,7 +53861,7 @@
   {
     "article_id": "ai26030833-ja",
     "title": "韓国、深層学習AIモデル「3.1 Pro」を発表",
-    "description": "Google DeepMindが新たなAIモデル「3.1 Pro」を発表しました。複雑な問題に対す���高度な分析能力を備え、医療や金融など幅広い分野での革新が期待されています。倫理的な課題への慎重な配慮も求められます。",
+    "description": "Google DeepMindが新たなAIモデル「3.1 Pro」を発表しました。複雑な問題に対する高度な分析能力を備え、医療や金融など幅広い分野での革新が期待されています。倫理的な課題への慎重な配慮も求められます。",
     "url": "https://justnow.kr/ja/article/ai/ai26030833-ja/ai26030833-ja-31-pro.html",
     "image_url": "https://justnow.kr/ja/article/ai/ai26030833-ja/ai26030833-ja.png",
     "image_alt": "심층적 분석을 위한 3.1 Pro 발표 관련 이미지",
@@ -54684,7 +54684,7 @@
   {
     "article_id": "pb25081103-ja",
     "title": "韓国の省エネ家電購入補助金、家計と環境に貢献",
-    "description": "韓国産業通商資源部が推進する省エネ家電購入補助金制度は、家計の負担軽減と環境負荷の低減を目的としています��本記事では、制度の概要、効果、今後の展望について分析します。",
+    "description": "韓国産業通商資源部が推進する省エネ家電購入補助金制度は、家計の負担軽減と環境負荷の低減を目的としています。本記事では、制度の概要、効果、今後の展望について分析します。",
     "url": "https://justnow.kr/ja/article/pb/pb25081103-ja/pb25081103-ja-pb25081103.html",
     "image_url": "https://justnow.kr/ja/article/pb/pb25081103-ja/pb25081103-ja.png",
     "image_alt": "에너지 1등급 가전제품 환급사업 안내 포스터",
@@ -54902,7 +54902,7 @@
   },
   {
     "article_id": "hl25081106-ja",
-    "title": "韓国・益山（イクサン）市の看板整備事業で不正資金9千万ウォン発見、捜査が拡大",
+    "title": "韓国・益山（イクサン）市の看板整備事業で不正��金9千万ウォン発見、捜査が拡大",
     "description": "韓国・益山（イクサン）市の看板整備事業を巡る不正疑惑が、会計課長の車両から発見された9千万ウォン（約900万円）をきっかけに、捜査が全方位的に拡大しています。事業の過程における不正だけでなく、資金の流れや関係企業の資金運用についても詳細な調査が行われています。",
     "url": "https://justnow.kr/ja/article/hl/hl25081106-ja/hl25081106-ja-9.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl25081106-ja/hl25081106-ja.png",
@@ -55408,7 +55408,7 @@
   {
     "article_id": "an25080902-ja",
     "title": "韓国・Google Genie 3、テキストからリアルタイム世界を生成。可能性と課題",
-    "description": "韓国のGoogle DeepMindが発表した世界モデル「Genie 3」は、テキスト入力のみで720p・24fpsのリアルタイム世界を生成する画期的な技術です。AGI（汎用人工知能）研究やシミュレーション産業に大きな影響を与える可能性を秘める一方で、その潜在能力と限界を客観的に分析する必要があります。",
+    "description": "韓国のGoogle DeepMindが発表した世界モデル「Genie 3」は、テキスト��力のみで720p・24fpsのリアルタイム世界を生成する画期的な技術です。AGI（汎用人工知能）研究やシミュレーション産業に大きな影響を与える可能性を秘める一方で、その潜在能力と限界を客観的に分析する必要があります。",
     "url": "https://justnow.kr/ja/article/an/an25080902-ja/an25080902-ja-genie-3.html",
     "image_url": "https://justnow.kr/ja/article/an/an25080902-ja/an25080902-ja.png",
     "image_alt": "구글 딥마인드 Genie 3 실시간 세계 생성 시연 화면",
@@ -56641,7 +56641,7 @@
   {
     "article_id": "hl25080503-ja",
     "title": "韓国国会議員のAI関連株名義貸し疑惑、政治不信を深刻化",
-    "description": "韓国のイ・チュンソク議員の秘書名義の証券口座でAI関連株の取引が行われていた疑惑が浮上し、政治権力を揺るがしています。この事件は公職者の倫理と政策の透明性に対する国民の不信感を増大させる恐れがあります。",
+    "description": "韓国のイ・チュンソク議員の秘書名義の証券口座でAI関連株の取引が行われていた疑惑が浮上し、政治権力を揺るがしています。この事件は公職者の���理と政策の透明性に対する国民の不信感を増大させる恐れがあります。",
     "url": "https://justnow.kr/ja/article/hl/hl25080503-ja/hl25080503-ja-ai.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl25080503-ja/hl25080503-ja.png",
     "image_alt": "이춘석 의원이 국회 본회의장에서 투표 후 자리로 이동하는 모습",
@@ -61445,7 +61445,7 @@
   {
     "article_id": "ap25090706-ja",
     "title": "韓国発、AIライティングツール「Rytr」がコンテンツ制作の壁を打破",
-    "description": "韓国のAIライティングツール「Rytr」は、初心者でも簡単に高品質なコンテンツを作成できる革新的なサービスです。ブログ記事、メール、広告コ��ーなど、多様な用途に対応し、無料プランでも月1万字まで生成可能です。韓国国内の個人クリエイターや中小企業を中心に利用が拡大しています。",
+    "description": "韓国のAIライティングツール「Rytr」は、初心者でも簡単に高品質なコンテンツを作成できる革新的なサービスです。ブログ記事、メール、広告コピーなど、多様な用途に対応し、無料プランでも月1万字まで生成可能です。韓国国内の個人クリエイターや中小企業を中心に利用が拡大しています。",
     "url": "https://justnow.kr/ja/article/ap/ap25090706-ja/ap25090706-ja-rytr-2025-ai.html",
     "image_url": "https://justnow.kr/ja/article/ap/ap25090706-ja/ap25090706-ja.png",
     "image_alt": "Rytr: 2025년 초보자도 사용 가능한 무료 AI 글쓰기 도구",
@@ -62053,7 +62053,7 @@
   {
     "article_id": "co25103004-ja",
     "title": "パウエル議長発言でビットコインが乱高下、12月利下げ不透明感",
-    "description": "パウエル米連邦準備制度理事会議長の発言を受け、ビットコイン価格が一時下落後に反発しました。市場は12月の利下げ期待を下方修正し、暗��資産市場全体の変動性が拡大しています。しかし、機関投資家の需要は依然として堅調に推移しています。",
+    "description": "パウエル米連邦準備制度理事会議長の発言を受け、ビットコイン価格が一時下落後に反発しました。市場は12月の利下げ期待を下方修正し、暗号資産市場全体の変動性が拡大しています。しかし、機関投資家の需要は依然として堅調に推移しています。",
     "url": "https://justnow.kr/ja/article/co/co25103004-ja/co25103004-ja-12.html",
     "image_url": "https://justnow.kr/ja/article/co/co25103004-ja/co25103004-ja.png",
     "image_alt": "파월 매파 발언에 비트코인 급락 후 반등, 12월 금리인하 불확실성",
@@ -62673,7 +62673,7 @@
   },
   {
     "article_id": "di25110307-ja",
-    "title": "韓国のChromeブラウザ、タブ分割機��が正式リリース",
+    "title": "韓国のChromeブラウザ、タブ分割機能が正式リリース",
     "description": "韓国のGoogle Chromeブラウザが、待ち望まれていた「タブ分割」機能を正式にリリースしました。マウスの右クリックで画面を左右に分割し、2つのウェブページを同時に閲覧できます。ChatGPTとの連携やブックマーク共有など、生産性向上に役立つ機能が搭載されています。",
     "url": "https://justnow.kr/ja/article/di/di25110307-ja/di25110307-ja-di25110307.html",
     "image_url": "https://justnow.kr/ja/article/di/di25110307-ja/di25110307-ja.png",
@@ -62944,7 +62944,7 @@
   {
     "article_id": "dt25090538-ja",
     "title": "韓国のマイクログリッド、デジタルツインで電力最適化を実現",
-    "description": "韓国国内の産業団地や大学キャンパスに導入��れたマイクログリッドのデジタルツインが、電力管理のパラダイムシフトを牽引しています。炭素集約度に基づいたスケジュール調整により、ピークカットや停電復旧シナリオを自動生成し、経済性と信頼性を両立しています。",
+    "description": "韓国国内の産業団地や大学キャンパスに導入されたマイクログリッ��のデジタルツインが、電力管理のパラダイムシフトを牽引しています。炭素集約度に基づいたスケジュール調整により、ピークカットや停電復旧シナリオを自動生成し、経済性と信頼性を両立しています。",
     "url": "https://justnow.kr/ja/article/dt/dt25090538-ja/dt25090538-ja-dt25090538.html",
     "image_url": "https://justnow.kr/ja/article/dt/dt25090538-ja/dt25090538-ja.png",
     "image_alt": "피크컷 자동조정: 전력 마이크로그리드 디지털 트윈",
@@ -63229,7 +63229,7 @@
   {
     "article_id": "dt25110215-ja",
     "title": "韓国の秋の観光名所130選、ネイバー地図で満喫",
-    "description": "韓国のネイバーは、文化体育観��部と韓国観光公社と協力し、「旅行に行く秋」キャンペーンを開始しました。ネイバー地図アプリで全国130ヶ所の秋の観光名所を紹介し、周辺の飲食店や宿泊施設の情報も連携して、充実した旅行計画を支援します。",
+    "description": "韓国のネイバーは、文化体育観光部と韓国観光公社と��力し、「旅行に行く秋」キャンペーンを開始しました。ネイバー地図アプリで全国130ヶ所の秋の観光名所を紹介し、周辺の飲食店や宿泊施設の情報も連携して、充実した旅行計画を支援します。",
     "url": "https://justnow.kr/ja/article/dt/dt25110215-ja/dt25110215-ja-130.html",
     "image_url": "https://justnow.kr/ja/article/dt/dt25110215-ja/dt25110215-ja.png",
     "image_alt": "네이버 지도 '여행가는 가을' 캠페인, 국내 관광명소 130곳 소개",
@@ -64155,7 +64155,7 @@
   {
     "article_id": "hk25090576-ja",
     "title": "韓国・ソウルの電子街、伝統と革新が融合する屋上展望台",
-    "description": "韓国・ソウルの鍾路（チョンノ）地区にある1970年代の電子製品市場、セウンアーケードが現代的なメイカースペースとして生まれ変わりました。屋上展望台からはソウルの360度パノラマビューを楽しめ、伝統的な電子部品店と3Dプリンティングスタジオが共存するユニークな空間です。",
+    "description": "韓国・ソウルの鍾路（チョンノ）地区にある1970年代の電子製品市場、セウンアーケードが現代的なメイカースペース��して生まれ変わりました。屋上展望台からはソウルの360度パノラマビューを楽しめ、伝統的な電子部品店と3Dプリンティングスタジオが共存するユニークな空間です。",
     "url": "https://justnow.kr/ja/article/hk/hk25090576-ja/hk25090576-ja-sewoon-arcade-rooftop-maker-heritage-meets.html",
     "image_url": "https://justnow.kr/ja/article/hk/hk25090576-ja/hk25090576-ja.png",
     "image_alt": "Sewoon Arcade Rooftop: Maker Heritage Meets City Views in Seoul's Electronics Quarter",
@@ -65512,7 +65512,7 @@
     "image_alt": "10분 유산소가 해마를 깨운다: BDNF로 본 뇌가소성",
     "keywords": [
       "有酸素運動",
-      "���の可塑性",
+      "脳の可塑性",
       "BDNF",
       "海馬",
       "認知機能",
@@ -66311,7 +66311,7 @@
     "description": "韓国の晋州市が、宇宙環境試験専門企業メカティエンエスとの協力を通じて、超小型衛星開発と宇宙航空国家産業団地の造成を推進しています。独自の技術力で宇宙航空産業の自立を目指し、グローバル市場への進出を加速させています。",
     "url": "https://justnow.kr/ja/article/lr/lr25111202-ja/lr25111202-ja-lr25111202.html",
     "image_url": "https://justnow.kr/ja/article/lr/lr25111202-ja/lr25111202-ja.png",
-    "image_alt": "진주시 우주항공산업, 메카티엔에스 중심으로 글로벌 도약",
+    "image_alt": "진주시 우주항공산업, 메카티엔에스 중심으��� 글로벌 도약",
     "keywords": [
       "韓国",
       "晋州市",
@@ -66939,7 +66939,7 @@
     "image_url": "https://justnow.kr/ja/article/mh/mh25092610-ja/mh25092610-ja.png",
     "image_alt": "햇빛 아래서 발뒤꿈치 들기 운동을 하는 중년 여성",
     "keywords": [
-      "骨粗鬆症",
+      "骨粗���症",
       "骨密度",
       "ビタミンD",
       "運動",
@@ -67570,7 +67570,7 @@
   {
     "article_id": "pe25083139-ja",
     "title": "韓国ラーメンの米国輸出、関税影響で大幅減",
-    "description": "韓国のラーメン輸出が、米国での関税強化直後に17.8%も減少しました。価格転嫁の難しさ、為替変動、物流コスト増などが複合的に影響しています。韓国の食品企業は、現地生産の拡大や高付加価値製品へのシフトで対応に乗り出しています。",
+    "description": "韓国のラーメン輸出が、米国での関税強化直後に17.8%も減少しました。価格転嫁���難しさ、為替変動、物流コスト増などが複合的に影響しています。韓国の食品企業は、現地生産の拡大や高付加価値製品へのシフトで対応に乗り出しています。",
     "url": "https://justnow.kr/ja/article/pe/pe25083139-ja/pe25083139-ja-k-178.html",
     "image_url": "https://justnow.kr/ja/article/pe/pe25083139-ja/pe25083139-ja.png",
     "image_alt": "트럼프 관세 여파, K라면 대미 수출 17.8% 급감",
@@ -68186,7 +68186,7 @@
   {
     "article_id": "pe25090412-ja",
     "title": "韓国・祖国革新党で性暴力問題が拡大、報道官が離党",
-    "description": "韓国・祖国革新党で発生した性暴力・セクハラ事件を受け、報道官が離党を宣言しました。被害者保護の不備と二次加害を主張する報道官と、党側の「全ての措置を完了した」という主張との間で対立が激化しています。",
+    "description": "韓国・祖国革新党で発生した性暴力・セクハラ事件を受け、報道官が離党を宣言しました。被害者保護の不備と二次加害を主張する報道官と、党側の「全ての措置���完了した」という主張との間で対立が激化しています。",
     "url": "https://justnow.kr/ja/article/pe/pe25090412-ja/pe25090412-ja-pe25090412.html",
     "image_url": "https://justnow.kr/ja/article/pe/pe25090412-ja/pe25090412-ja.png",
     "image_alt": "조국혁신당 성비위 파문, 강미정 대변인 탈당으로 확산",
@@ -68562,7 +68562,7 @@
   {
     "article_id": "pe25091110-ja",
     "title": "韓国、特検の捜査期間延長と主要人物逮捕で捜査加速",
-    "description": "韓国で、内乱疑惑、キム・��ンヒ氏関連、海兵隊員死亡事件の3つの特別検察（特検）の捜査期間がそれぞれ延長されました。また、主要な関係者が逮捕されるなど、捜査が活発化しています。国会は、特検法の改正案を可決し、捜査期間の更なる延長を可能にしました。",
+    "description": "韓国で、内乱疑惑、キム・ゴンヒ氏関連、海兵隊員死亡事件の3つの特別検察（特検）の捜査期間がそれぞれ延長されました。また、主要な関係者が逮捕されるなど、捜査が活発化しています。国会は、特検法の改正案を可決し、捜査期間の更なる延長を可能にしました。",
     "url": "https://justnow.kr/ja/article/pe/pe25091110-ja/pe25091110-ja-30-3.html",
     "image_url": "https://justnow.kr/ja/article/pe/pe25091110-ja/pe25091110-ja.png",
     "image_alt": "내란특검 30일 연장·'삼부토건' 키맨 이기훈 체포·김계환 전 사령관 내일 소환·'더 센' 3대 특검법 통과",
@@ -69137,7 +69137,7 @@
   {
     "article_id": "ai260319073508-ja",
     "title": "韓国でAIによる賃金情報アクセスが急増",
-    "description": "韓国では、AIチャットボット「ChatGPT」を通��て賃金や報酬に関する質問が1日あたり約300万件寄せられています。これは、これまでアクセスが難しかった賃金情報をAIが補完し、労働者の交渉力を高める可能性を示唆しています。",
+    "description": "韓国では、AIチャットボット「ChatGPT」を通じて賃金や報酬に関する質問が1日あたり約300万件寄せられています。これは、これまでアクセスが難しかった賃金情報をAIが補完し、労働者の交渉力を高める可能性を示唆しています。",
     "url": "https://justnow.kr/ja/article/ai/ai260319073508-ja/ai260319073508-ja-300-gpt.html",
     "image_url": "https://justnow.kr/ja/article/ai/ai260319073508-ja/ai260319073508-ja.png",
     "image_alt": "미국인들, 하루 300만 건 임금 질문을 챗GPT에 던진다",
@@ -69361,7 +69361,7 @@
   {
     "article_id": "hl26031902-ja",
     "title": "韓国、米軍がイランのミサイル基地を攻撃か",
-    "description": "韓国時間で、米軍の中央軍がホルムズ海峡沿岸のイランのミサイル基地を攻撃したと発表しました。世界有数の海上輸送ルートであるホルムズ海峡周辺での攻撃であり、国際的な緊張が高まる可能性があります。",
+    "description": "韓国時間で、米軍の中央軍がホルムズ海峡沿岸のイランのミサイル基地を攻撃したと発表しました���世界有数の海上輸送ルートであるホルムズ海峡周辺での攻撃であり、国際的な緊張が高まる可能性があります。",
     "url": "https://justnow.kr/ja/article/hl/hl26031902-ja/hl26031902-ja-hl26031902.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl26031902-ja/hl26031902-ja.png",
     "image_alt": "미군, 호르무즈 해안 이란 미사일 기지 폭격 주장",
@@ -71451,7 +71451,7 @@
   {
     "article_id": "tc26031610-ja",
     "title": "韓国の伝統文化、職人の創作活動を支える基盤となるべき",
-    "description": "韓国のキム・ヘギョン夫人は、伝統文化への関心が単なる流行で終わらず、職人たちの創作活動を支える基盤となるべきだと強調しました。伝統工芸の価値を広げ、次世代に継承するためには、創作環境の改善と大衆の理解促進が不可欠です。",
+    "description": "韓国のキム・ヘギョン夫人は、伝統文化への関心が単なる流行で終わらず、職人たちの創作活動を支える基盤となるべきだと強調しました。伝統工芸の価値を広げ、次世代に継承するためには���創作環境の改善と大衆の理解促進が不可欠です。",
     "url": "https://justnow.kr/ja/article/tc/tc26031610-ja/tc26031610-ja-tc26031610.html",
     "image_url": "https://justnow.kr/ja/article/tc/tc26031610-ja/tc26031610-ja.png",
     "image_alt": "김혜경 여사 \"전통문화 확산이 장인 창작 기반으로 이어져야\"",
@@ -72207,7 +72207,7 @@
   },
   {
     "article_id": "hl260317003-ja",
-    "title": "韓国の全世帯の35%は単身世帯、賃貸住宅への移行が加速",
+    "title": "韓��の全世帯の35%は単身世帯、賃貸住宅への移行が加速",
     "description": "韓国の金履杓（キム・イタク）国土交通次官は、単身世帯の増加と全世帯詐欺の影響により、賃貸住宅への移行が加速していると指摘しました。政府は、若者や単身世帯の負担軽減策を検討するとともに、投機的な多戸住宅所有者への対策を強化する方針です。",
     "url": "https://justnow.kr/ja/article/hl/hl260317003-ja/hl260317003-ja-1-35.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317003-ja/hl260317003-ja.png",
@@ -72480,7 +72480,7 @@
   {
     "article_id": "hl260317007-ja",
     "title": "韓国・済州城の城壁、84mが発見！防御施設「余蔵」が初確認",
-    "description": "韓国・済州島の世界遺産本部は、済州市にある済州城の石積み修復工事中に、これまで木々に隠れていた済州城の円形の城壁84mを発見しました。城壁上部には防御施設である「余蔵」が確認できる状態であり、済州城の余蔵施設が実際に確認されたのは今回が初めてです。",
+    "description": "韓国・済州島の世界遺産本部は、済州市にある済州城の石積み修復工事中に、これまで木々に隠れていた済州城の円形の城壁84mを発見しました。城壁上部には防御施設である「余蔵��が確認できる状態であり、済州城の余蔵施設が実際に確認されたのは今回が初めてです。",
     "url": "https://justnow.kr/ja/article/hl/hl260317007-ja/hl260317007-ja-84m.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317007-ja/hl260317007-ja.png",
     "image_alt": "제주성 원형 성곽 84m 발견…방어시설 '여장' 최초 확인",
@@ -72544,7 +72544,7 @@
   {
     "article_id": "hl260317052-ja",
     "title": "韓国大統領、憲法改正に「釜馬抗争」の条項追加を提案",
-    "description": "韓国のイ・ジェミョン大統領は、憲法改正の議論において、5・18民主化運動の精神に加え、釜馬抗争の精神も憲法前文に盛り込むよう提案しました。段階的な憲法改正への取り組みを示し、政府内での検討と立場整理を指示しました。",
+    "description": "韓国のイ・ジェミョン大統領は、憲法改正の議論において、5・18民主化運動の精神に加え、釜馬抗争の精神も憲法前文に盛り込むよう提案しました。段��的な憲法改正への取り組みを示し、政府内での検討と立場整理を指示しました。",
     "url": "https://justnow.kr/ja/article/hl/hl260317052-ja/hl260317052-ja-hl260317052.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317052-ja/hl260317052-ja.png",
     "image_alt": "이재명 대통령, 개헌 논의에 부마항쟁 헌법전문 수록 제안",
@@ -72661,7 +72661,7 @@
   {
     "article_id": "hl260317027-ja",
     "title": "イラン、UAEの港湾と空港を攻撃。中東情勢が緊迫",
-    "description": "イランがUAEの重要港湾フジャイラとドバイ国際空港を相次いで攻撃しました。UAEはミサイルとドローンを多数迎撃しましたが、インフ���への攻撃は激化の一途をたどっています。国際的なエネルギー供給にも影響が及ぶ可能性があります。",
+    "description": "イランがUAEの重要港湾フジャイラとドバイ国際空港を相次いで攻撃しました。UAEはミサイルとドローンを多数迎撃しましたが、インフラへの攻撃は激化の一途をたどっています。国際的なエネルギー供給にも影響が及ぶ可能性があります。",
     "url": "https://justnow.kr/ja/article/hl/hl260317027-ja/hl260317027-ja-iran-uae-attack.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317027-ja/hl260317027-ja.png",
     "image_alt": "UAEのフジャイラ港とドバイ国際空港を攻撃するイランのドローン",
@@ -72907,7 +72907,7 @@
   {
     "article_id": "hl260317038-ja",
     "title": "韓国：MWCバルセロナで最新スマホ技術をチェック",
-    "description": "韓国のジャ���ナリスト、ポール・カーター氏が、スペイン・バルセロナで開催されたモバイル・ワールド・コングレス（MWC）で最新のスマートフォン、ガジェット、技術トレンドを調査しました。BBCの番組「Tech Now」で紹介された内容は、シンガポール・エアショーのドローン技術に関するレポートと合わせて配信されました。",
+    "description": "韓国のジャーナリスト、ポール・カーター氏が、スペイン・バルセロナで開催されたモバイル・ワールド・コングレス（MWC）で最新のスマートフォン、ガジェット、技術トレンドを調査しました。BBCの番組「Tech Now」で紹介された内容は、シンガポール・エアショーのドローン技術に関するレポートと合わせて配信されました。",
     "url": "https://justnow.kr/ja/article/hl/hl260317038-ja/hl260317038-ja-korea-mwc-barcelona-latest-smartphone-technology.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317038-ja/hl260317038-ja.png",
     "image_alt": "韓国のポール・カーター氏がMWCバルセロナで最新のスマートフォン技術を調査する様子",
@@ -73019,7 +73019,7 @@
   {
     "article_id": "hl260317054-ja",
     "title": "韓国のボウリング場経営者が15年にわたり奨学金を提供し、学生を支援",
-    "description": "韓国の朝鮮大学は、キム・ピョンジュン氏が同大学の体育学科に対し、15年間にわたり累計8000万ウォン（約800万円）の奨学金を寄付し続けたことを発表しました。キム氏は、学生との交流を通じて、経済的な支援だけでなく、精神的な支えにもなっています。",
+    "description": "韓国の朝鮮大学は、キム・ピョンジュン氏が同大学の体育学科に対し、15年間にわたり累計8000万ウォン（約800万円）の奨学金を寄付し続け���ことを発表しました。キム氏は、学生との交流を通じて、経済的な支援だけでなく、精神的な支えにもなっています。",
     "url": "https://justnow.kr/ja/article/hl/hl260317054-ja/hl260317054-ja-korean-bowling-owner-scholarship.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317054-ja/hl260317054-ja.png",
     "image_alt": "韓国の朝鮮大学で奨学金を提供するキム・ピョンジュン氏",
@@ -73150,7 +73150,7 @@
   },
   {
     "article_id": "hl260317046-ja",
-    "title": "CNNヒーローズ���ケリー・リパとアンダーソン・クーパーが司会のスター特番を放送",
+    "title": "CNNヒーローズ、ケリー・リパとアンダーソン・クーパーが司会のスター特番を放送",
     "description": "CNNが、世界食糧計画を支援するホセ・アンドレス氏や、ウクライナ支援に尽力するショーン・ペン氏など、著名人の社会貢献活動を紹介する特別番組「CNNヒロース: オールスター・トリビュート」を放送します。番組は12月11日に生放送されます。",
     "url": "https://justnow.kr/ja/article/hl/hl260317046-ja/hl260317046-ja-cnn-heroes-all-star-tribute.html",
     "image_url": "https://justnow.kr/ja/article/hl/hl260317046-ja/hl260317046-ja.png",
@@ -73625,7 +73625,7 @@
     "description": "最新の調査で、韓国の李大統領の支持率が58.2%と、前回の調査から1.1%上昇しました。この結果は、大統領の政策に対する国民の評価が改善していることを示唆しています。",
     "url": "https://justnow.kr/ja/article/pb/pb26031006-ja/pb26031006-ja-582.html",
     "image_url": "https://justnow.kr/ja/article/pb/pb26031006-ja/pb26031006-ja.png",
-    "image_alt": "대통령 지지율 상승 관련 이미지",
+    "image_alt": "대통�� 지지율 상승 관련 이미지",
     "keywords": [
       "韓国",
       "李大統領",
@@ -73780,7 +73780,7 @@
     "description": "韓国で注目を集めている断食ダイエット。短期的には体重減少効果が期待できるものの、長期的な視点で見ると効果が限定的であるという研究結果が発表されました。健康的な体重管理には、食生活の改善や運動との組み合わせが不可欠です。",
     "url": "https://justnow.kr/ja/article/kh/kh26031003-ja/kh26031003-ja-kh26031003.html",
     "image_url": "https://justnow.kr/ja/article/kh/kh26031003-ja/kh26031003-ja.png",
-    "image_alt": "간헐적 단���, 체중 감량에 장기적 효과는 의문 관련 이미지",
+    "image_alt": "간헐적 단식, 체중 감량에 장기적 효과는 의문 관련 이미지",
     "keywords": [
       "断食ダイエット",
       "間欠的断食",
@@ -73952,7 +73952,7 @@
   {
     "article_id": "kc26031001-ja",
     "title": "K-POPの世界進出とHYBE株価暴落事件：文化産業の成功と課題",
-    "description": "BTSの活動に関する情報が引き金となりHYBEの株価が暴落した事件は、K-POPの世界化とともに韓国文化産業の成長と、その裏に潜む問題を浮き彫りにしました。HYBEの社員による事前売却は情報格差と倫理的問題を引き起こし、韓国文化産業の発展と並行して解決すべき課題を提示しています。",
+    "description": "BTSの活動に関する情報が引き金となりHYBEの株価が暴落した事件は、K-POPの世界化とともに韓国文化産業の成長と、その裏に潜む問題を浮き彫りにしました。HYBEの社員による事前売却は情報格差と倫理的問題を引き起こし、韓国文化産業の発展と並行して解決す��き課題を提示しています。",
     "url": "https://justnow.kr/ja/article/kc/kc26031001-ja/kc26031001-ja-k.html",
     "image_url": "https://justnow.kr/ja/article/kc/kc26031001-ja/kc26031001-ja.png",
     "image_alt": "BTS 활동 소식으로 하이브 폭락 관련 이미지",
@@ -74284,7 +74284,7 @@
   {
     "article_id": "kc26031016-ja",
     "title": "BTS、3年ぶり完全体アルバム「ARIRANG」発表…伝統とK-POP融合",
-    "description": "韓国のBTSが3年9ヶ月ぶりに完全体アルバム「ARIRANG」をリリースし、大きな話題を呼んでいます。韓国の伝統音楽であるアリランを現代的なK-POPスタイルで再構成したこのアルバムは、音楽的な革新性と韓国文化の国際的な発信を目指した新たな試みとして注目されています。",
+    "description": "韓国のBTSが3年9ヶ月ぶりに完���体アルバム「ARIRANG」をリリースし、大きな話題を呼んでいます。韓国の伝統音楽であるアリランを現代的なK-POPスタイルで再構成したこのアルバムは、音楽的な革新性と韓国文化の国際的な発信を目指した新たな試みとして注目されています。",
     "url": "https://justnow.kr/ja/article/kc/kc26031016-ja/kc26031016-ja-bts-arirang-3-k.html",
     "image_url": "https://justnow.kr/ja/article/kc/kc26031016-ja/kc26031016-ja.png",
     "image_alt": "BTS 완전체 앨범 발표 관련 이미지",
@@ -74560,7 +74560,7 @@
     "image_alt": "BTS 제이홉 팬, 북구에 3년째 후원 관련 이미지",
     "keywords": [
       "BTS",
-      "ジェイホ��プ",
+      "ジェイホープ",
       "韓国",
       "光州北区",
       "ファン活動",
@@ -74904,7 +74904,7 @@
     "description": "韓国の科学技術情報通信部が主催する「国民AI競技大会」は、AI技術の民主化と日常的な活用拡大を目指します。専門家でなくても参加しやすい課題設定でAIへのアクセスを向上させ、受賞作品の事業化を支援することで革新的な生態系を構築することを目指しています。",
     "url": "https://justnow.kr/ja/article/ai/ai260311195910-ja/ai260311195910-ja-korea-ai-competition.html",
     "image_url": "https://justnow.kr/ja/article/ai/ai260311195910-ja/ai260311195910-ja.png",
-    "image_alt": "AI 일상화 시대, '대국민 AI 경진대회'가 열어가는 민주적 기술 확산의 길",
+    "image_alt": "AI 일상�� 시대, '대국민 AI 경진대회'가 열어가는 민주적 기술 확산의 길",
     "keywords": [],
     "category": "ai",
     "date": "2026-03-20",
